@@ -1,0 +1,29 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.image {
+  height: 120px;
+  background: linear-gradient(135deg, #9cff8f, #a24ba2, #2563eb);
+}
+
+.name {
+  margin: 12px 12px 4px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.price {
+  margin: 0 12px 12px;
+  color: #2563eb;
+  font-size: 14px;
+}

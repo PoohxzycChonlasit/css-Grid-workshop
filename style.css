@@ -1,0 +1,32 @@
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+div.photo {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 14px;
+  border-radius: 4px;
+}
+.photo-01 {
+  background: #3b82f6;
+}
+.photo-02 {
+  background: #8b5cf6;
+}
+.photo-03 {
+  background: #ec4899;
+}
+.photo-04 {
+  background: #f59e0b;
+}
+.photo-05 {
+  background: #10b981;
+}
+.photo-06 {
+  background: #6366f1;
+}
